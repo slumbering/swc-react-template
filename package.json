@@ -21,11 +21,11 @@
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@modern-js/swc-plugins": "^0.6.11",
     "@swc/core": "^1.13.5",
     "@swc/plugin-react-remove-properties": "^9.5.0",
     "html-webpack-plugin": "^5.6.3",
     "swc-loader": "^0.2.6",
+    "swc-plugin-react-remove-proptypes": "file:./@swc-plugin-react-remove-proptypes",
     "webpack": "5.102.1",
     "webpack-cli": "^5.1.4",
     "webpack-dev-server": "^5.2.0"

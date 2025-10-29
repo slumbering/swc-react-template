@@ -14,11 +14,10 @@
     "experimental": {
       "plugins": [
         [
-          "@swc/plugin-react-remove-properties",
-          {
-            "properties": ["^data-test"]
-          }
-        ]
+          "swc-plugin-react-remove-proptypes",
+          {}
+        ],
+        ["@swc/plugin-react-remove-properties", { "properties": ["data-testid"] }]
       ]
     }
   },
@@ -26,4 +25,3 @@
     "type": "commonjs"
   }
 }
-
