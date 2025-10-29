@@ -1,0 +1,33 @@
+{
+  "name": "swc-react-template",
+  "version": "1.0.0",
+  "description": "React 18 boilerplate with Webpack 5 and SWC",
+  "main": "index.js",
+  "scripts": {
+    "start": "webpack serve --mode development --open",
+    "build": "webpack --mode production",
+    "dev": "webpack serve --mode development"
+  },
+  "keywords": [
+    "react",
+    "webpack",
+    "swc"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "prop-types": "^15.8.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@modern-js/swc-plugins": "^0.6.11",
+    "@swc/core": "^1.13.5",
+    "@swc/plugin-react-remove-properties": "^9.5.0",
+    "html-webpack-plugin": "^5.6.3",
+    "swc-loader": "^0.2.6",
+    "webpack": "5.102.1",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^5.2.0"
+  }
+}

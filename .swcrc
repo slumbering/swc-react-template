@@ -1,0 +1,29 @@
+{
+  "$schema": "https://swc.rs/schema.json",
+  "jsc": {
+    "parser": {
+      "syntax": "ecmascript",
+      "jsx": true
+    },
+    "transform": {
+      "react": {
+        "runtime": "automatic"
+      }
+    },
+    "target": "es2015",
+    "experimental": {
+      "plugins": [
+        [
+          "@swc/plugin-react-remove-properties",
+          {
+            "properties": ["^data-test"]
+          }
+        ]
+      ]
+    }
+  },
+  "module": {
+    "type": "commonjs"
+  }
+}
+
